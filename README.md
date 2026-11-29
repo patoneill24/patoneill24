@@ -31,7 +31,6 @@ I'm Patrick, a Full-Stack Web Developer for [DataThink](https://datathink.io/) a
 - Desgined, Developed, and Deployed a web application that provides platform for recording medication history for yourself and family
 - Tech Stack: React, Express.JS, Postgres Database
 - Coming Soon: Major Refactor to frontend design
-- [Deployed Site](https://api.medication-family-tracker.xyz)
 
 
 ## Technologies and Tools
