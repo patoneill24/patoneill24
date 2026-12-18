@@ -17,7 +17,7 @@ I'm Patrick, a Full-Stack Web Developer for [DataThink](https://datathink.io/) a
 - Cron job set up to pull final scores from college football API and grant points to users who make correct predictions. Users were alerted via email when they're overall score got updated
 - OTP authentication, leveraging Resend for sending emails
 - Coming soon: March Madness Sweet 16 bracket predictions! 
-- [Deployed Site](https://www.bracket-iq.app/)
+- [Deployed Site](https://cfp-predictor-khaki.vercel.app/)
 
 
 ### Olin (AI Interviewer) 
